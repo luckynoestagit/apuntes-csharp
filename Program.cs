@@ -1,4 +1,4 @@
-﻿string Libro = "El programador pragmatico";
+﻿/*string Libro = "El programador pragmatico";
 
 //estas listas ocupan espacio en memoria Array = fijo.
 int [] numeros = {23, 45, 16, 37, 3, 99, 22};
@@ -160,4 +160,19 @@ while (entero <= emergencia)
     entero++;
 }
 
+*/
 
+// creando objetos
+
+Pelicula p = new Pelicula();
+p.Titulo = "Matix";
+p.Año = "1999";
+p.Director = "hermanas Wachowski";
+p.Describirse();
+
+
+Empleado e = new Empleado();
+e.nombre ="Marcos";
+e.departamento= "finanzas";
+e.salario= 1200;
+e.imprimirDatos();
